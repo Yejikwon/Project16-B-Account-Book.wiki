@@ -1,7 +1,7 @@
 
-## Week 1 산출물
+## 🚀 Week 1 산출물 정리 
 <details>
-  <summary>MongoDB - ERD (설계 참고용)</summary>
+  <summary>🔖 <b>MongoDB - ERD (설계 참고용)</b></summary>
 
 ### MongoDB를 사용할 예정입니다.
 - 설계를 어떻게 진행할지에 대해서, 1주차에는 참고용으로 `ERD`로 설명드리겠습니다.
@@ -71,7 +71,7 @@ CREATE TABLE `transaction` ( -- 거래 내역
 </details>
 
 <details>
-  <summary>Work Flow</summary>
+  <summary>🔖 <b>Work Flow</b></summary>
 
 ![image](https://user-images.githubusercontent.com/38288479/99493488-a25f3c80-29b2-11eb-88b0-e098e44bfdc1.png)
 
@@ -80,7 +80,7 @@ CREATE TABLE `transaction` ( -- 거래 내역
 </details>
 
 <details>
-  <summary>PR / ISSUE / BUG Template</summary>
+  <summary>🔖 <b>PR / ISSUE / BUG Template</b></summary>
 
 <br />
 
@@ -158,7 +158,7 @@ Write here
 </details>
 
 <details>
-  <summary>화면 설계 (기획서) </summary>
+  <summary>🔖 <b>화면 설계 (기획서)</b> </summary>
 
 - `moqups`를 활용한 기획서 작성
 
@@ -209,7 +209,7 @@ Write here
 </details>
 
 <details>
-  <summary>고민 요소</summary>
+  <summary>🤔 <b>고민 요소</b></summary>
 
 ### MMS -> Text Parsing
 - 문자 내용을 통해 지출 카테고리를 어떻게 확인할 수 있을까?
